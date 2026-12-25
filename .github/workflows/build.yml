@@ -38,4 +38,5 @@ jobs:
     steps:
       - uses: geode-sdk/build-geode-mod-docker/merge@v1
         with:
+        sdk: latest
           upload: true
