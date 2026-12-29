@@ -7,10 +7,10 @@
 		"ios": "2.2091"
 	},
 	"id": "mobile.keybinds",
-	"name": " Mobile Keybinds",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"name": "Mobile Keybinds",
+	"version": "1.0.0",
+	"developer": "XckretX",
+	"description": "A mod that changes keyboard keybinds ",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
