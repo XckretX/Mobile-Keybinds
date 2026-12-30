@@ -14,4 +14,18 @@
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
+},
+"settings": {
+    "jump-p1": {
+        "name": "Player 1 Jump",
+        "type": "keybind",
+        "category": "gameplay",
+        "default": ["Space", "W", "Up"]
+    },
+    "jump-p2": {
+        "name": "Player 2 Jump",
+        "type": "keybind",
+        "category": "gameplay",
+        "default": ["Up", "W"]
+    }
 }
