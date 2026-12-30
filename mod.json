@@ -13,7 +13,6 @@
 	"description": "A mod that changes keyboard keybinds ",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
-	}
 },
 "settings": {
     "jump-p1": {
@@ -28,4 +27,5 @@
         "category": "gameplay",
         "default": ["Up", "W"]
     }
+}
 }
